@@ -1,0 +1,28 @@
+# --- Generated clone output (do NOT commit: large + other sites' content) ---
+cloned_sites/
+out_dir/
+*_cloned/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Playwright browser binaries (installed per-machine) ---
+# (installed via `python -m playwright install chromium`, not committed)
+
+# --- Editor / OS cruft ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
